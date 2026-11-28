@@ -1,0 +1,17 @@
+# Build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Local Steam Workshop upload configs
+*.vdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,90 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AE2DeepSpace</AssemblyName>
+    <RootNamespace>AE2DeepSpace</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\..\Probably Stolen_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- TextAnchor, needed by CustomUIBuilder.BeginRow/BeginColumn defaults in the cell window. -->
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- UnityEngine.JsonUtility lives in this module (used by the Phase 2A snapshot JSON proof). -->
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Canvas / RenderMode / RectTransformUtility for the terminal window screen clamp. -->
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Input.mousePosition for the F9 Debug Drop Probe. -->
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>..\..\Probably Stolen_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\Probably Stolen_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>..\..\Probably Stolen_Data\Managed\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- The game's own Newtonsoft.Json copy. Unity JsonUtility silently drops fields whose type is a
+         custom class from a runtime-loaded mod assembly (proved by the Phase 2A in-game test), so the
+         snapshot codec uses Json.NET. ModdingGuide "能力声明与扫描器": Newtonsoft.Json without
+         TypeNameHandling is free, and the game's bundled copy must be referenced, never shipped. -->
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\Probably Stolen_Data\Managed\Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Files that are part of the shipped mod folder. Textures/ is optional in Phase 1. -->
+  <ItemGroup>
+    <ModLocalizationFiles Include="Localization\**\*" />
+    <ModTextureFiles Include="Textures\**\*" Condition="Exists('$(MSBuildProjectDirectory)\Textures')" />
+  </ItemGroup>
+
+  <Target Name="CopyModToModsFolder" AfterTargets="Build">
+    <PropertyGroup>
+      <ModOutputDir>$(MSBuildProjectDirectory)\..\..\Mods\AE2DeepSpace\</ModOutputDir>
+    </PropertyGroup>
+    <MakeDir Directories="$(ModOutputDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\manifest.xml" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\README.md" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true" Condition="Exists('$(MSBuildProjectDirectory)\README.md')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\LICENSE" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true" Condition="Exists('$(MSBuildProjectDirectory)\LICENSE')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\preview.png" DestinationFolder="$(ModOutputDir)" SkipUnchangedFiles="true" Condition="Exists('$(MSBuildProjectDirectory)\preview.png')" />
+    <Copy SourceFiles="@(ModLocalizationFiles)"
+          DestinationFiles="@(ModLocalizationFiles->'$(ModOutputDir)Localization\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ModTextureFiles)"
+          DestinationFiles="@(ModTextureFiles->'$(ModOutputDir)Textures\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true"
+          Condition="'@(ModTextureFiles)' != ''" />
+  </Target>
+
+</Project>

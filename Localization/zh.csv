@@ -1,0 +1,543 @@
+ae2ds_item_drive_name,ME 驱动器
+ae2ds_item_drive_desc,放置最多 10 个存储元件并接入全店 ME 网络的机架。双击可装入元件；优先级高者先填充。
+ae2ds_item_drive_flavor,一排嗡嗡作响的空插槽。
+ae2ds_item_cell_item_1k_name,ME 物品存储元件（1k）
+ae2ds_item_cell_item_1k_desc,容量为 1k 的数字化物品存储元件，可存 8 种物品变体；内容随元件一起保存。
+ae2ds_item_cell_item_1k_flavor,一块封装好的存储板。
+ae2ds_item_cell_item_4k_name,ME 物品存储元件（4k）
+ae2ds_item_cell_item_4k_desc,容量为 4k 的数字化物品存储元件，可存 8 种物品变体；内容随元件一起保存。
+ae2ds_item_cell_item_4k_flavor,一块封装好的存储板。
+ae2ds_item_cell_item_16k_name,ME 物品存储元件（16k）
+ae2ds_item_cell_item_16k_desc,容量为 16k 的数字化物品存储元件，可存 8 种物品变体；内容随元件一起保存。
+ae2ds_item_cell_item_16k_flavor,一块封装好的存储板。
+ae2ds_item_cell_item_64k_name,ME 物品存储元件（64k）
+ae2ds_item_cell_item_64k_desc,容量为 64k 的数字化物品存储元件，可存 8 种物品变体；内容随元件一起保存。
+ae2ds_item_cell_item_64k_flavor,一块封装好的存储板。
+ae2ds_item_cell_item_256k_name,ME 物品存储元件（256k）
+ae2ds_item_cell_item_256k_desc,容量为 256k 的数字化物品存储元件，可存 8 种物品变体；内容随元件一起保存。
+ae2ds_item_cell_item_256k_flavor,一块封装好的存储板。
+ae2ds_item_cell_fluid_1k_name,ME 流体存储元件（1k）
+ae2ds_item_cell_fluid_1k_desc,容量为 1k 的数字化流体存储元件，最多存 5 种液体；内容随元件一起保存。
+ae2ds_item_cell_fluid_1k_flavor,装进口袋的储罐。
+ae2ds_item_cell_fluid_4k_name,ME 流体存储元件（4k）
+ae2ds_item_cell_fluid_4k_desc,容量为 4k 的数字化流体存储元件，最多存 5 种液体；内容随元件一起保存。
+ae2ds_item_cell_fluid_4k_flavor,装进口袋的储罐。
+ae2ds_item_cell_fluid_16k_name,ME 流体存储元件（16k）
+ae2ds_item_cell_fluid_16k_desc,容量为 16k 的数字化流体存储元件，最多存 5 种液体；内容随元件一起保存。
+ae2ds_item_cell_fluid_16k_flavor,装进口袋的储罐。
+ae2ds_item_cell_fluid_64k_name,ME 流体存储元件（64k）
+ae2ds_item_cell_fluid_64k_desc,容量为 64k 的数字化流体存储元件，最多存 5 种液体；内容随元件一起保存。
+ae2ds_item_cell_fluid_64k_flavor,装进口袋的储罐。
+ae2ds_item_cell_fluid_256k_name,ME 流体存储元件（256k）
+ae2ds_item_cell_fluid_256k_desc,容量为 256k 的数字化流体存储元件，最多存 5 种液体；内容随元件一起保存。
+ae2ds_item_cell_fluid_256k_flavor,装进口袋的储罐。
+ae2ds_item_storage_bus_name,ME 存储总线
+ae2ds_item_storage_bus_desc,把店里现有的外部容器接入 ME 网络。在背包中激活它即可选择目标、优先级、访问模式和物品过滤。
+ae2ds_item_storage_bus_flavor,一根没有线的线缆。
+ae2ds_item_import_bus_name,ME 输入总线
+ae2ds_item_import_bus_desc,每 1 秒持续把目标容器中匹配的物品拉入 ME 网络；可标记最多 9 种物品并切换遍历或循环模式。
+ae2ds_item_import_bus_flavor,它只会拿。很有礼貌地拿。
+ae2ds_item_export_bus_name,ME 输出总线
+ae2ds_item_export_bus_desc,每 1 秒持续把 ME 网络中标记的物品推送到目标容器；可标记最多 9 种物品并切换遍历或循环模式。
+ae2ds_item_export_bus_flavor,它只会给。偶尔给。
+ae2ds_item_pattern_provider_name,ME 样板供应器
+ae2ds_item_pattern_provider_desc,把编码好的处理样板送入真实机器，并把产物自动收回 ME 网络。
+ae2ds_item_pattern_provider_flavor,九个槽位，以及非常强烈的个人意见。
+ae2ds_item_blank_pattern_name,空白样板
+ae2ds_item_blank_pattern_desc,尚未编码的样板。激活它或使用终端“样板”页进行编码。
+ae2ds_item_blank_pattern_flavor,还是一张白纸。
+ae2ds_item_terminal_name,ME 终端
+ae2ds_item_terminal_desc,接入 ME 网络的统一入口，支持物品与流体存取、样板编码及自动合成任务管理。
+ae2ds_item_terminal_flavor,摸起来温温的，正等待指令。
+ae2ds_item_crafting_unit_name,ME 合成单元
+ae2ds_item_crafting_unit_desc,2×2 的 CPU 方块。装入一个通用存储组件（1k–256k），它的容量就会计入相连的合成 CPU。
+ae2ds_item_crafting_unit_flavor,一座微型工厂的四分之一。
+ae2ds_item_accelerator_name,并行处理单元
+ae2ds_item_accelerator_desc,为相邻的合成 CPU 增加 +1 并行合成操作（上限 16）。
+ae2ds_item_accelerator_flavor,更快一点。总有办法的。
+ae2ds_debug_spawn_kit,生成 AE2 测试套装
+ae2ds_ui_not_implemented_title,应用能源：深空的
+ae2ds_ui_not_implemented_header,尚未实现
+ae2ds_ui_not_implemented_body,{0} 已经存在，玩法将在后续阶段开放。
+ae2ds_ui_not_implemented_id,标识符：{0}
+ae2ds_ui_not_implemented_tags,AE2 标签：
+ae2ds_ui_not_implemented_no_tags,（无）
+ae2ds_ui_not_implemented_close,关闭
+ae2ds_debug_snapshot_test,测试快照往返
+ae2ds_reject_unknown,无法存入该物品。
+ae2ds_reject_container,数字存储不接受容器。
+ae2ds_reject_machine,数字存储不接受机器。
+ae2ds_reject_content,数字存储不接受带有内容的物品。
+ae2ds_reject_ae2_part,数字存储不接受 AE2 部件。
+ae2ds_reject_pattern,数字存储不接受样板。
+ae2ds_debug_cell_storage_test,测试元件存储
+ae2ds_debug_give_filled_cell,生成已填充 1k 元件
+ae2ds_cell_window_header,元件内容
+ae2ds_cell_window_kind,{0}元件 · {1}
+ae2ds_cell_window_used,已用：{0} / {1} 单位
+ae2ds_cell_window_used_fluid,已用：{0} / {1} mL
+ae2ds_cell_window_types,类型：{0} / {1}
+ae2ds_cell_window_variants,内容：
+ae2ds_cell_window_empty,该元件是空的。
+ae2ds_cell_window_more,……还有 {0} 项
+ae2ds_cell_window_close,关闭
+ae2ds_cell_kind_item,物品
+ae2ds_cell_kind_fluid,流体
+ae2ds_cell_variant_line,{0} × {1}
+ae2ds_cell_fluid_line,{0}：{1} mL
+ae2ds_cell_item_unknown,未知物品（{0}）
+ae2ds_cell_liquid_unknown,未知液体（{0}）
+ae2ds_cell_tooltip_kind,{0}存储元件 · {1}
+ae2ds_cell_tooltip_capacity,容量：{0} / {1} 单位
+ae2ds_cell_tooltip_fluid_capacity,容量：{0} / {1} mL
+ae2ds_cell_tooltip_types,类型：{0} / {1}
+ae2ds_cell_tooltip_fluids,液体：{0} / {1}
+ae2ds_cell_unsupported_version,此元件由更新版本的模组写入，当前为只读。
+ae2ds_debug_dump_network,导出网络
+ae2ds_debug_force_rebuild,强制重建
+ae2ds_debug_network_test,测试网络存储
+ae2ds_drive_window_cells_label,存储元件
+ae2ds_drive_tooltip_cells,存储元件：{0} / {1}
+ae2ds_drive_tooltip_capacity,物品存储：{0} / {1} 单位
+ae2ds_drive_tooltip_types,物品种类：{0}
+ae2ds_drive_tooltip_fluid,流体存储：{0} / {1} mL
+ae2ds_drive_tooltip_priority,优先级：{0}
+ae2ds_drive_tooltip_status,状态：{0}
+ae2ds_drive_status_valid,正常
+ae2ds_drive_status_invalid,无效
+ae2ds_item_cell_item_housing_name,物品元件外壳
+ae2ds_item_cell_item_housing_desc,空的 ME 物品存储元件外壳；可装入通用存储组件。
+ae2ds_item_cell_item_housing_flavor,等待记忆的空壳。
+ae2ds_item_cell_fluid_housing_name,流体元件外壳
+ae2ds_item_cell_fluid_housing_desc,空的 ME 流体存储元件外壳；可装入通用存储组件。
+ae2ds_item_cell_fluid_housing_flavor,等待储罐的空壳。
+ae2ds_item_component_1k_name,存储组件（1k）
+ae2ds_item_component_1k_desc,容量为 1k 的存储组件，可装入物品元件外壳与流体元件外壳。
+ae2ds_item_component_1k_flavor,真正负责记住东西的部件。
+ae2ds_item_component_4k_name,存储组件（4k）
+ae2ds_item_component_4k_desc,容量为 4k 的存储组件，可装入物品元件外壳与流体元件外壳。
+ae2ds_item_component_4k_flavor,真正负责记住东西的部件。
+ae2ds_item_component_16k_name,存储组件（16k）
+ae2ds_item_component_16k_desc,容量为 16k 的存储组件，可装入物品元件外壳与流体元件外壳。
+ae2ds_item_component_16k_flavor,真正负责记住东西的部件。
+ae2ds_item_component_64k_name,存储组件（64k）
+ae2ds_item_component_64k_desc,容量为 64k 的存储组件，可装入物品元件外壳与流体元件外壳。
+ae2ds_item_component_64k_flavor,真正负责记住东西的部件。
+ae2ds_item_component_256k_name,存储组件（256k）
+ae2ds_item_component_256k_desc,容量为 256k 的存储组件，可装入物品元件外壳与流体元件外壳。
+ae2ds_item_component_256k_flavor,真正负责记住东西的部件。
+ae2ds_debug_cell_disassembly_test,测试元件拆解
+ae2ds_cell_component_name,卡住的存储元件：{0}（{1}）
+ae2ds_cell_component_stuck,卡住的存储元件（无法直接取出，请用螺丝刀拆解）
+ae2ds_cell_tooltip_disassemble,用螺丝刀拆解
+ae2ds_disassembly_success,已将 {0} 拆解为 {1} + {2}。
+ae2ds_disassembly_failed,无法拆解 {0}：{1}。
+ae2ds_disassembly_reason_not_cell,它不是存储元件
+ae2ds_disassembly_reason_not_empty,里面还有物品或液体
+ae2ds_disassembly_reason_no_space,没有空间放置拆出的部件
+ae2ds_disassembly_reason_create_failed,无法创建拆出的部件
+ae2ds_terminal_title,ME 终端
+ae2ds_tab_storage,存储
+ae2ds_tab_crafting,合成
+ae2ds_tab_patterns,样板
+ae2ds_tab_jobs,任务
+ae2ds_coming_later,此页面将在后续阶段开放。
+ae2ds_storage_search,搜索物品…
+ae2ds_filter_all,全部
+ae2ds_filter_items,仅物品
+ae2ds_filter_fluids,仅流体
+ae2ds_view_source,来源
+ae2ds_view_type,类型
+ae2ds_source_stored,已存储
+ae2ds_source_craftable,可合成
+ae2ds_sort_by,排序依据
+ae2ds_sort_name,名称
+ae2ds_sort_mod,模组
+ae2ds_sort_count,数量
+ae2ds_order_by,排序顺序
+ae2ds_order_asc,正序
+ae2ds_order_desc,倒序
+ae2ds_terminal_length,终端长度
+ae2ds_length_shortest,最短
+ae2ds_length_short,短
+ae2ds_length_medium,中
+ae2ds_length_long,长
+ae2ds_length_longest,最长
+ae2ds_drop_hint,拖入物品存入网络；Shift+拖入液体容器存入液体
+ae2ds_storage_tooltip,{0} × {1}
+ae2ds_storage_tooltip_craftable,{0}（可合成，尚未存储）
+ae2ds_drop_no_space,已拒绝放入：网络没有空闲物品存储空间。
+ae2ds_drop_held,无法存入或退回 {0}；它暂存在终端掉落区。
+ae2ds_drop_partial,只存入了 {0} / {1}；剩余部分暂存在终端掉落区。
+ae2ds_extract_none,网络中没有可取出的匹配物品。
+ae2ds_extract_success,已取出 {0} 个 {1}。
+ae2ds_extract_partial,背包已满；已将 {0} 个 {1} 放回网络。
+ae2ds_extract_failed,无法取出 {0}。
+ae2ds_extract_no_target,未释放在有效容器上；{0} 个 {1} 仍留在网络中。
+ae2ds_extract_drag_partial,已放置 {0} 个；已将 {1} 个 {2} 放回网络。
+ae2ds_setting_filter,筛选
+ae2ds_setting_sort,排序
+ae2ds_setting_order,顺序
+ae2ds_setting_length,终端长度
+ae2ds_setting_filter_tooltip,0 = 全部，1 = 仅物品，2 = 仅流体
+ae2ds_setting_sort_tooltip,0 = 名称，1 = 模组，2 = 数量
+ae2ds_setting_order_tooltip,0 = 正序，1 = 倒序
+ae2ds_setting_length_tooltip,0 = 最短，1 = 短，2 = 中，3 = 长，4 = 最长
+ae2ds_fluid_hold_container,请手持一个液体容器来取出液体。
+ae2ds_fluid_container_full,液体容器已满。
+ae2ds_fluid_network_empty,网络中没有 {0}。
+ae2ds_fluid_not_container,{0} 不是液体容器。
+ae2ds_fluid_stored,已存入 {0} 的 {1}。
+ae2ds_fluid_extracted,已取出 {0} 的 {1}。
+ae2ds_fluid_transfer_failed,无法转移 {0}。
+ae2ds_fluid_tooltip,{0}\n{1}
+ae2ds_fluid_no_liquid,容器中没有液体。
+ae2ds_fluid_no_capacity,网络没有可用的液体容量。
+ae2ds_fluid_no_variant,该格子没有流体。
+ae2ds_fluid_partial,已存入 {0}，容器中剩余 {1}。
+ae2ds_fluid_no_backpack_container,背包中没有还有空余容量的液体容器。
+ae2ds_fluid_no_backpack_content,背包中没有装有液体的液体容器。
+ae2ds_fluid_pending,已选择液体：{0}。点击容器装入，或点击样板编辑器的输入/输出列表加入液体行；点击其他位置取消。
+ae2ds_fluid_pending_cancelled,已取消液体装入。
+ae2ds_fluid_pending_pattern,已选择液体：{0} 已加入样板编辑器。
+ae2ds_debug_probe_fluid_gesture,探测流体手势
+ae2ds_debug_fluid_terminal_test,测试流体终端
+ae2ds_debug_dump_variants,导出变体
+ae2ds_debug_drop_probe,调试拖放探针
+ae2ds_debug_terminal_shape,记录终端形状
+ae2ds_bus_window_title,ME 存储总线
+ae2ds_bus_target_label,目标
+ae2ds_bus_target_unknown,未知目标：
+ae2ds_bus_priority_label,优先级
+ae2ds_bus_priority_invalid,优先级必须是整数。
+ae2ds_bus_mode_label,访问模式
+ae2ds_bus_mode_read_write,读写
+ae2ds_bus_mode_read_only,只读（仅可取出）
+ae2ds_bus_mode_write_only,只写（仅可存入）
+ae2ds_bus_filter_mode_label,过滤模式
+ae2ds_bus_filter_all,全部物品
+ae2ds_bus_filter_allow,仅允许列表内
+ae2ds_bus_filter_block,屏蔽列表内
+ae2ds_bus_filters_label,过滤标识符
+ae2ds_bus_filter_empty,没有过滤器。可使用“从世界中添加”，也可以留空。
+ae2ds_bus_filter_remove,移除
+ae2ds_bus_pick,从世界中添加
+ae2ds_bus_pick_hint,左键点击物品添加，右键或 Esc 退出。
+ae2ds_bus_pick_added,已添加过滤器。
+ae2ds_bus_pick_none,没有添加物品。
+ae2ds_bus_pick_cancelled,已退出世界拾取。
+ae2ds_bus_status_label,状态
+ae2ds_bus_status_connected,已连接
+ae2ds_bus_status_disconnected,未连接
+ae2ds_bus_status_items,物品：{0}
+ae2ds_bus_save,保存
+ae2ds_bus_cancel,取消
+ae2ds_bus_saved,配置已保存。
+ae2ds_bus_missing_bus,该存储总线已不在店中。
+ae2ds_bus_target_parent,父容器
+ae2ds_bus_target_front_counter,前柜台
+ae2ds_bus_target_back_counter,后柜台
+ae2ds_bus_target_back_counter_extra,后柜台（附加）
+ae2ds_bus_target_display_case,展示柜
+ae2ds_bus_target_player_inventory,玩家背包
+ae2ds_bus_target_hidden,隐藏储物
+ae2ds_bus_target_afterhour,下班后储物
+ae2ds_bus_target_hireling,雇员背包
+ae2ds_bus_target_vending_machine,自动售货机
+ae2ds_bus_target_vending_fountain,饮料机
+ae2ds_bus_target_sold,已售出物品
+ae2ds_bus_target_trash,垃圾桶
+ae2ds_bus_error_no_parent,存储总线不在容器内。
+ae2ds_bus_error_no_target,找不到目标。
+ae2ds_bus_error_ae2_part,AE2 元件不能作为目标。
+ae2ds_bus_error_no_inventory,目标没有可用的物品栏。
+ae2ds_bus_error_self,存储总线不能以自身为目标。
+ae2ds_debug_storage_bus_test,测试存储总线
+ae2ds_item_controller_name,ME 控制器
+ae2ds_item_controller_desc,为 ME 网络供电的网络控制器。放入有电的电池即可驱动全店 ME 网络与自动化。
+ae2ds_item_controller_flavor,十二盏灯，一份非常重要的工作。
+ae2ds_controller_window_status_label,状态
+ae2ds_controller_window_battery_label,电池
+ae2ds_controller_status_format,状态：{0}
+ae2ds_controller_status_powered,已供电
+ae2ds_controller_status_unpowered,未供电
+ae2ds_controller_tooltip_status,供电：{0}
+ae2ds_controller_tooltip_charge,电量：{0} / {1}
+ae2ds_controller_tooltip_no_battery,未放入电池
+ae2ds_debug_machine_presentation_test,测试机器外观
+ae2ds_bus_window_title_import,ME 输入总线
+ae2ds_bus_window_title_export,ME 输出总线
+ae2ds_bus_budget_label,每夜预算
+ae2ds_bus_budget_invalid,请输入 1 到 4096 之间的整数。
+ae2ds_bus_tooltip_hint,激活以运行总线。使用右键菜单中的“配置”修改设置。
+ae2ds_bus_tooltip_import,容器内自动放入的物品会转入 ME 网络；手动放入和已固定的物品会保留。
+ae2ds_debug_import_export_test,测试输入输出总线
+ae2ds_debug_run_night_tick,立即运行夜间结算
+ae2ds_debug_dump_bus_state,导出总线状态
+ae2ds_pattern_kind_crafting,合成样板
+ae2ds_pattern_kind_processing,处理样板
+ae2ds_pattern_tooltip_kind,类型：{0}
+ae2ds_pattern_tooltip_primary,主输出：{0}
+ae2ds_pattern_tooltip_counts,输入：{0} · 输出：{1}
+ae2ds_pattern_tooltip_inputs,输入：{0}
+ae2ds_pattern_tooltip_outputs,输出：{0}
+ae2ds_pattern_primary_mark,(主)
+ae2ds_pattern_corrupt,样板损坏
+ae2ds_pattern_blank_hint,空白样板——激活以编码。
+ae2ds_pattern_unknown_item,未知物品（{0}）
+ae2ds_pattern_unknown_liquid,未知液体（{0}）
+ae2ds_pattern_summary,{0} · {1} · 输入 {2}
+ae2ds_pattern_new,新建样板
+ae2ds_pattern_no_blank,背包里没有空白样板。
+ae2ds_pattern_backpack_full,背包已满；无法拆出一个空白样板。
+ae2ds_pattern_create_failed,无法创建样板物品。
+ae2ds_pattern_not_blank,该样板已经编码。
+ae2ds_pattern_missing_item,样板物品已不存在。
+ae2ds_pattern_saved,样板已保存。
+ae2ds_pattern_cancelled,已取消编码；样板仍为空白。
+ae2ds_pattern_editor_title,样板编码器
+ae2ds_pattern_preview_title,编码样板预览（通过“配置”打开）
+ae2ds_pattern_kind_label,类型：
+ae2ds_pattern_inputs_label,输入
+ae2ds_pattern_outputs_label,输出
+ae2ds_pattern_pick,从世界拾取
+ae2ds_pattern_pick_hint,左键点击物品加入；右键或 Esc 退出。
+ae2ds_pattern_pick_none,没有拾取到物品。
+ae2ds_pattern_pick_cancelled,停止拾取
+ae2ds_pattern_pick_added,已加入样板。
+ae2ds_pattern_pick_rejected,该物品不能用于样板。
+ae2ds_pattern_pick_empty_fluid,该容器没有液体。
+ae2ds_pattern_remove,删除此行
+ae2ds_pattern_primary,主输出
+ae2ds_pattern_empty_inputs,尚未添加输入。
+ae2ds_pattern_empty_outputs,尚未添加输出。
+ae2ds_pattern_save,保存
+ae2ds_pattern_cancel,取消
+ae2ds_pattern_close,关闭
+ae2ds_pattern_view,查看
+ae2ds_pattern_list_empty,没有已编码的样板。
+ae2ds_pattern_reject_no_inputs,至少需要一个输入。
+ae2ds_pattern_reject_no_outputs,至少需要一个输出。
+ae2ds_pattern_reject_empty_id,有一行缺少物品或液体。
+ae2ds_pattern_reject_bad_count,数量必须大于零。
+ae2ds_pattern_reject_too_many_inputs,最多 81 个输入。
+ae2ds_pattern_reject_too_many_outputs,最多 27 个输出。
+ae2ds_pattern_reject_unknown_kind,未知样板类型。
+ae2ds_pattern_reject_unknown_item,未知物品。
+ae2ds_pattern_reject_unknown_liquid,未知液体。
+ae2ds_pattern_reject_ae2_part,AE2 部件不能作为样板输入或输出。
+ae2ds_pattern_reject_pattern,样板不能作为样板输入或输出。
+ae2ds_pattern_reject_container,容器不能作为样板输入或输出。
+ae2ds_pattern_reject_machine,机器不能作为样板输入或输出。
+ae2ds_pattern_reject_content,装有内容的物品不能作为样板输入或输出。
+ae2ds_debug_pattern_test,测试样板
+ae2ds_debug_dump_pattern_page,导出样板页面
+ae2ds_pattern_encoded_name,编码样板
+ae2ds_pattern_encoded_desc,带有输入/输出数据的样板。“配置”可打开预览，也可原地重置为空白样板。
+ae2ds_pattern_reset,重置为空白样板
+ae2ds_pattern_reset_done,样板已重置为空白，物品本身已保留。
+ae2ds_pattern_reset_confirm,将此样板重置为空白？物品会保留。
+ae2ds_pattern_reset_failed,重置失败；样板数据未改变。
+ae2ds_pattern_menu_reset,重置为空白样板
+ae2ds_pattern_page_hint,上方：存储。点击格子加入，Shift+点击加入输出，也可把格子拖到列表。下方：编辑器与编码。
+ae2ds_pattern_open_hint,点击打开样板编辑器
+ae2ds_pattern_top_slot,样板槽
+ae2ds_pattern_slot_empty,样板槽：空（可拖入空白或编码样板）
+ae2ds_pattern_slot_blank,槽位：{0}（空白，可编码）
+ae2ds_pattern_slot_encoded,槽位：{0}（已编码）
+ae2ds_pattern_slot_corrupt,槽位：{0}（损坏）
+ae2ds_pattern_slot_hint,把样板拖到这里，随时可以拖出。空白和编码样板都可以。为空时，“编码”会先从 AE 网络、再从背包取空白样板。
+ae2ds_pattern_slot_occupied,该槽位已有样板。
+ae2ds_pattern_encode,编码 →
+ae2ds_pattern_encode_done,样板已编码。可从输出格取出。
+ae2ds_pattern_encode_failed,编码失败。
+ae2ds_pattern_load_done,已把样板数据载入编辑器。
+ae2ds_pattern_output_slot,输出
+ae2ds_pattern_output_empty,输出：空
+ae2ds_pattern_output_taken,已放入背包。
+ae2ds_pattern_output_in_bag,编码样板已在背包中。
+ae2ds_pattern_drop_hint,把物品拖到行内格子可替换，拖到输入/输出列表可新增一行；样板请拖入样板槽。
+ae2ds_pattern_focus_inputs,当前编辑输入。点击存储格子加入此处。
+ae2ds_pattern_focus_outputs,当前编辑输出。点击存储格子加入此处。
+ae2ds_pattern_click_add,把物品拖到此格可替换本行；拖到列表空白处可新增一行。
+ae2ds_pattern_clear,清空草稿
+ae2ds_pattern_clear_done,草稿已清空；样板槽已保留。
+ae2ds_pattern_qty_invalid,数量必须是正整数。
+ae2ds_pattern_list_label,已编码样板
+ae2ds_pattern_list_hint,原地重置会保留物品并清空样板数据。
+ae2ds_pattern_no_blank_anywhere,AE 网络和背包里都没有找到空白样板。
+ae2ds_pattern_overwrite_confirm,编辑器已有内容。再次点击样板槽以载入该样板并覆盖草稿。
+ae2ds_provider_error_no_machine,机器槽中没有安装机器。
+ae2ds_provider_error_no_pattern,该槽位正在等待，但样板已丢失。
+ae2ds_provider_error_corrupt,样板已损坏或不是有效的处理样板。
+ae2ds_provider_error_fluid,该样板需要流体；供应器暂不支持流体。
+ae2ds_provider_error_missing_input,网络中缺少该样板所需的全部原料。
+ae2ds_provider_error_machine_rejected,机器拒绝了部分原料；所有物品均已退回。
+ae2ds_provider_error_timeout,超时前没有出现产物。
+ae2ds_provider_error_restore,无法从网络还原物品；没有丢失任何物品。
+ae2ds_provider_error_unknown,未知的供应器错误。
+ae2ds_provider_status_format,状态：{0}
+ae2ds_provider_status_idle,空闲
+ae2ds_provider_status_waiting,等待产物（{0}）
+ae2ds_provider_status_error,错误（{0}）
+ae2ds_provider_status_no_machine,未安装机器
+ae2ds_provider_window_machine_label,机器
+ae2ds_provider_window_patterns_label,样板
+ae2ds_provider_window_blocking_toggle,阻塞：{0}
+ae2ds_provider_window_clear_errors,清除错误
+ae2ds_provider_blocking_on,开
+ae2ds_provider_blocking_off,关
+ae2ds_provider_tooltip_status,状态：{0}
+ae2ds_provider_tooltip_slots,槽位：{0} 等待 / {1} 错误 / {2} 总计
+ae2ds_provider_tooltip_machine,机器：{0}
+ae2ds_provider_tooltip_no_machine,无
+ae2ds_provider_tooltip_blocking,阻塞：{0}
+ae2ds_provider_tooltip_hint,打开供应器窗口以安装机器和九个处理样板。样板在夜间运行。
+ae2ds_debug_test_pattern_provider,测试样板供应器
+ae2ds_debug_dump_providers,输出供应器状态
+ae2ds_crafting_unit_window_header,合成单元
+ae2ds_crafting_unit_slot_label,存储组件
+ae2ds_crafting_unit_status_empty,未安装存储组件。
+ae2ds_crafting_unit_status_format,组件：{0} · 容量 {1} 单位
+ae2ds_crafting_unit_tooltip_component,组件：{0}
+ae2ds_crafting_unit_tooltip_capacity,为 CPU 增加 {0} 单位容量
+ae2ds_crafting_unit_tooltip_empty,空：请装入一个存储组件（1k–256k）。
+ae2ds_crafting_unit_tooltip_disassemble,用螺丝刀把单元和它的组件拆开。
+ae2ds_accelerator_tooltip,为相邻的合成 CPU 增加 +1 并行操作（上限 16）。
+ae2ds_disassembly_reason_crafting_no_component,它没有安装存储组件
+ae2ds_disassembly_reason_cpu_job_running,该 CPU 还有合成任务在运行
+ae2ds_debug_crafting_cpu_test,测试合成 CPU
+ae2ds_job_state_queued,排队中
+ae2ds_job_state_running,运行中
+ae2ds_job_state_done,已完成
+ae2ds_job_state_failed,失败
+ae2ds_job_state_cancelled,已取消
+ae2ds_job_state_label,状态：{0}
+ae2ds_job_error_label,错误：{0}
+ae2ds_job_progress,进度：{0}/{1}
+ae2ds_job_remaining,剩余：{0}/{1}
+ae2ds_job_cpu_format,CPU #{0}
+ae2ds_job_cpu_status,CPU #{0}：{1}/{2} 单位
+ae2ds_job_item_line,{0} x{1}
+ae2ds_job_title,合成任务
+ae2ds_job_list_empty,所有 CPU 都没有合成任务。
+ae2ds_job_cancel,取消
+ae2ds_job_clear_finished,清除已完成
+ae2ds_job_refresh,刷新
+ae2ds_job_cleared,已清除 {0} 个任务。
+ae2ds_job_cancelled_ok,任务已取消；持有的物品已尽可能退回。
+ae2ds_job_blocked_hint,产物正在等待网络空间；每秒重试。
+ae2ds_job_selected,已选择：{0}
+ae2ds_job_select_item,选择要合成的产物。
+ae2ds_job_quantity_label,数量
+ae2ds_job_submit,合成
+ae2ds_job_accepted,已在 CPU #{2} 排队 {1} x {0}（{3}/{4} 单位）。
+ae2ds_job_no_craftable,没有可合成的产物。请编码合成样板并放入供应器。
+ae2ds_job_no_cpu_hint,没有合成 CPU 拥有足够的空闲容量。
+ae2ds_job_processing_queued,处理任务已排队；供应器将在其机器上执行。
+ae2ds_job_error_no_save,请先载入存档再合成。
+ae2ds_job_error_qty,请输入 1 到 1000000 之间的数量。
+ae2ds_job_error_no_pattern,没有合成样板能产出该物品。
+ae2ds_job_error_no_cpu,没有可用的合成 CPU。
+ae2ds_job_error_cpu_failed,有 CPU 存在失败任务；请先在任务页清除。
+ae2ds_job_error_cpu_busy,所有 CPU 都在处理其他任务。
+ae2ds_job_error_capacity,没有 CPU 拥有足够的空闲容量来完成该任务。
+ae2ds_job_error_capacity_run,载入后该 CPU 的容量不足以容纳此任务。
+ae2ds_job_error_write,无法把任务保存到 CPU 上。
+ae2ds_job_error_missing,缺少：{0}
+ae2ds_job_error_output_blocked,产物受阻：网络已满。
+ae2ds_job_error_pattern,样板无效。
+ae2ds_job_error_fluid,任务引擎暂不支持流体样板。
+ae2ds_job_error_restore,无法创建产物物品；没有消耗任何原料。
+ae2ds_job_error_unknown,任务错误：{0}
+ae2ds_job_error_no_provider,没有样板供应器拥有该处理样板。请把样板放入带有机器的供应器。
+ae2ds_job_error_provider_busy,该供应器槽位已在处理其他任务。
+ae2ds_job_error_provider_gone,供应器或其样板已消失；任务已停止。
+ae2ds_job_error_provider_no_machine,供应器未连接机器。
+ae2ds_job_error_provider_input,供应器无法把配方原料放入机器。
+ae2ds_job_error_provider_timeout,机器未在预期时间内产出。
+ae2ds_job_error_provider_failed,供应器无法运行此样板。
+ae2ds_debug_crafting_job_test,测试合成任务
+ae2ds_job_plan_title,合成任务
+ae2ds_job_plan_step1,合成数量：{0}
+ae2ds_job_plan_step2,查看单步合成计划并选择 CPU。
+ae2ds_job_plan_input,{0}：需要 {1}，现有 {2}
+ae2ds_job_plan_output,{0} x {1}
+ae2ds_job_plan_missing,缺少
+ae2ds_job_plan_cpus,合成 CPU
+ae2ds_job_plan_cpu_option,CPU #{0}：{1}/{2} 单位，并行 {3}
+ae2ds_job_plan_no_cpu,没有 CPU 能接受此任务。请释放容量、清除失败任务或建造处理 CPU。
+ae2ds_job_plan_confirm,确认合成
+ae2ds_job_plan_cancel,取消
+ae2ds_job_plan_close,关闭
+ae2ds_job_plan_result,任务 {0} 已提交（{1}）。
+ae2ds_job_plan_stale,该 CPU 已不可用；请选择其他 CPU。
+
+ae2ds_job_error_cycle,检测到样板循环：{0}
+ae2ds_job_error_too_deep,样板依赖链过深（超过 16 层）。
+ae2ds_job_error_too_large,合成计划规模超过上限，请减少数量。
+ae2ds_job_plan_step2_tree,查看递归合成计划并选择 CPU。
+ae2ds_job_plan_tree_header,递归计划（共 {0} 个步骤）：
+ae2ds_job_plan_tree_node,{0}：需要 {1}（库存 {2}，合成 {3}）
+ae2ds_job_plan_tree_missing,{0}：需要 {1}（库存 {2}，缺少 {3}）
+ae2ds_job_plan_byproducts,副产物：{0}
+ae2ds_job_plan_peak,预计 CPU 峰值占用：{0} 单位
+ae2ds_job_step_line,[{0}] {1}：剩余 {2}/{3} 次
+ae2ds_job_step_waiting,[{0}] {1}：等待产物 {2}（剩余 {3}/{4} 次）
+ae2ds_job_step_done,[{0}] {1}：已完成（{2} 次）
+ae2ds_job_kind_crafting,合成
+ae2ds_job_kind_processing,处理
+ae2ds_debug_recursive_crafting_test,测试递归合成
+ae2ds_power_offline_banner,⚠ 电力不足 / ME 网络离线（请在 ME 控制器放入有电电池）
+ae2ds_power_online_status,ME 网络在线（电量：{0}/{1}）
+ae2ds_power_offline_error,ME 网络离线：请为 ME 控制器供电或在配置中关闭电力需求。
+ae2ds_cfg_power_enabled,启用 ME 网络电力需求
+ae2ds_cfg_power_enabled_tip,开启后需要至少一台有电的 ME 控制器以驱动夜间自动化与合成；关闭则始终在线。
+ae2ds_cfg_usage_mult,网络功耗倍率
+ae2ds_cfg_usage_mult_tip,缩放 ME 网络每夜耗电量（0 = 免费，1.0 = 默认）。
+ae2ds_cfg_import_budget,输入总线每夜预算
+ae2ds_cfg_import_budget_tip,单条输入总线每夜最多搬运的物品单位数。
+ae2ds_cfg_export_budget,输出总线每夜预算
+ae2ds_cfg_export_budget_tip,单条输出总线每夜最多输出的物品单位数。
+ae2ds_cfg_provider_timeout,样板供应器超时天数
+ae2ds_cfg_provider_timeout_tip,机器加工超过该天数未产出时将标记为超时错误。
+ae2ds_cfg_max_job_items,单次合成任务物品上限
+ae2ds_cfg_max_job_items_tip,防止递归合成展开过大的安全上限。
+ae2ds_cfg_debug_logs,启用详细调试日志
+ae2ds_cfg_debug_logs_tip,开启后将向 F8 控制台输出每步合成与供货日志。
+ae2ds_debug_phase10_test,测试电力配置与压测
+
+# Fluid buses, 9-mark continuous tick & Houraisan Kaguya acquisition
+ae2ds_item_fluid_import_bus_name,ME 流体输入总线
+ae2ds_item_fluid_import_bus_desc,可绑定任意流体容器或机器，每 1 秒持续抽取最多 9 种标记流体进入 ME 网络。
+ae2ds_item_fluid_import_bus_flavor,把瓶瓶罐罐里的每滴液体都收进数据海。
+ae2ds_item_fluid_export_bus_name,ME 流体输出总线
+ae2ds_item_fluid_export_bus_desc,每 1 秒从 ME 网络持续输出最多 9 种标记流体至目标流体容器。
+ae2ds_item_fluid_export_bus_flavor,精准定量，永不溢流。
+ae2ds_bus_window_title_fluid_import,ME 流体输入总线配置
+ae2ds_bus_window_title_fluid_export,ME 流体输出总线配置
+ae2ds_bus_tooltip_fluid_import,拖动到任意流体容器上即可直接绑定并抽取流体；双击或右键配置最多 9 种流体。
+ae2ds_bus_tooltip_fluid_export,拖动到任意流体容器上即可直接绑定并注入流体；双击或右键配置最多 9 种流体。
+ae2ds_bus_transfer_mode_label,运输模式
+ae2ds_bus_transfer_traverse,遍历（前一个运输完后再进行下一个）
+ae2ds_bus_transfer_cycle,循环（按标记顺序轮流运输）
+ae2ds_bus_marked_label,已标记物品 ({0}/{1}) — 每秒数量
+ae2ds_bus_marked_fluid_label,已标记流体 ({0}/{1}) — 每秒 mL
+ae2ds_bus_marked_empty,尚未标记任何条目（输入总线未标记时默认抽取全部；输出总线需先标记）。
+ae2ds_bus_marked_full,最多只能标记 9 种物品或流体。
+ae2ds_bus_marked_qty_unit,个/秒
+ae2ds_bus_marked_qty_ml,mL/秒
+ae2ds_bus_add_fluid,添加流体
+ae2ds_bus_pick_fluid,从流体容器点选流体
+ae2ds_bus_pick_fluid_hint,点击世界中装有流体的容器以添加标记（右键/Esc 取消）
+ae2ds_bus_run_now,立即执行一次
+ae2ds_bus_run_done,本次已搬运 {0} 个
+ae2ds_bus_run_fluid_done,本次已搬运 {0} mL
+ae2ds_bus_status_fluids,{0} 个流体容器
+ae2ds_bus_tick_hint,在线时每 1 秒自动按标记与模式持续执行。
+ae2ds_upgrade_alien_tech_title,外星科技
+ae2ds_upgrade_alien_tech_desc,接入深空之外的神秘频率，获得外星人“蓬莱山辉夜”的联系方式。解锁后她将于明日到访，之后你可在休眠面板花费 1000 信用点邀请她次日前来售卖 应用能源 相关机器与元件。
+ae2ds_service_kaguya_name,邀请“蓬莱山辉夜”
+ae2ds_kaguya_name,蓬莱山辉夜
+ae2ds_kaguya_dialog_1,哎呀，居然真的有人联系上了妾身呢？妾身是蓬莱山辉夜——来自比空旷迷人的宇宙。
+ae2ds_kaguya_dialog_2,这些是妾身带来的最新产品，它们非常强大，因此价格不会那么美丽。

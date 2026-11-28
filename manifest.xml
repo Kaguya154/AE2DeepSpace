@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>ae2_deepspace</ID>
+  <Name>应用能源：可能是深空的</Name>
+  <Author>Kaguya154</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>Applied Energistics 2-inspired ME digital storage, item/fluid cells, 1x2 item &amp; fluid import/export buses (9-slot traverse/cycle 1s tick), pattern providers for real machines, recursive multiblock crafting CPUs, controller power network, and post-game alien merchant Houraisan Kaguya for Probably Stolen.</Description>
+  <GameVersions>
+    <Version>0.46</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>AE2DeepSpace.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

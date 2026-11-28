@@ -1,0 +1,578 @@
+ae2ds_item_drive_name,ME Drive
+ae2ds_item_drive_desc,A rack that holds up to 10 storage cells and exposes them to the shop-wide ME network. Double-click to insert cells; higher priority fills first.
+ae2ds_item_drive_flavor,A humming rack of empty sockets.
+ae2ds_item_cell_item_1k_name,ME Item Storage Cell (1k)
+ae2ds_item_cell_item_1k_desc,A digital item storage cell with 1k capacity and 8 item variants. Its contents travel with the cell.
+ae2ds_item_cell_item_1k_flavor,A sealed slab of memory.
+ae2ds_item_cell_item_4k_name,ME Item Storage Cell (4k)
+ae2ds_item_cell_item_4k_desc,A digital item storage cell with 4k capacity and 8 item variants. Its contents travel with the cell.
+ae2ds_item_cell_item_4k_flavor,A sealed slab of memory.
+ae2ds_item_cell_item_16k_name,ME Item Storage Cell (16k)
+ae2ds_item_cell_item_16k_desc,A digital item storage cell with 16k capacity and 8 item variants. Its contents travel with the cell.
+ae2ds_item_cell_item_16k_flavor,A sealed slab of memory.
+ae2ds_item_cell_item_64k_name,ME Item Storage Cell (64k)
+ae2ds_item_cell_item_64k_desc,A digital item storage cell with 64k capacity and 8 item variants. Its contents travel with the cell.
+ae2ds_item_cell_item_64k_flavor,A sealed slab of memory.
+ae2ds_item_cell_item_256k_name,ME Item Storage Cell (256k)
+ae2ds_item_cell_item_256k_desc,A digital item storage cell with 256k capacity and 8 item variants. Its contents travel with the cell.
+ae2ds_item_cell_item_256k_flavor,A sealed slab of memory.
+ae2ds_item_cell_fluid_1k_name,ME Fluid Storage Cell (1k)
+ae2ds_item_cell_fluid_1k_desc,A digital fluid storage cell with 1k capacity, holding up to 5 fluids. Its contents travel with the cell.
+ae2ds_item_cell_fluid_1k_flavor,Tanks that fit in your pocket.
+ae2ds_item_cell_fluid_4k_name,ME Fluid Storage Cell (4k)
+ae2ds_item_cell_fluid_4k_desc,A digital fluid storage cell with 4k capacity, holding up to 5 fluids. Its contents travel with the cell.
+ae2ds_item_cell_fluid_4k_flavor,Tanks that fit in your pocket.
+ae2ds_item_cell_fluid_16k_name,ME Fluid Storage Cell (16k)
+ae2ds_item_cell_fluid_16k_desc,A digital fluid storage cell with 16k capacity, holding up to 5 fluids. Its contents travel with the cell.
+ae2ds_item_cell_fluid_16k_flavor,Tanks that fit in your pocket.
+ae2ds_item_cell_fluid_64k_name,ME Fluid Storage Cell (64k)
+ae2ds_item_cell_fluid_64k_desc,A digital fluid storage cell with 64k capacity, holding up to 5 fluids. Its contents travel with the cell.
+ae2ds_item_cell_fluid_64k_flavor,Tanks that fit in your pocket.
+ae2ds_item_cell_fluid_256k_name,ME Fluid Storage Cell (256k)
+ae2ds_item_cell_fluid_256k_desc,A digital fluid storage cell with 256k capacity, holding up to 5 fluids. Its contents travel with the cell.
+ae2ds_item_cell_fluid_256k_flavor,Tanks that fit in your pocket.
+ae2ds_item_storage_bus_name,ME Storage Bus
+ae2ds_item_storage_bus_desc,Connects an external shop container to the ME network. Activate it in the inventory to choose the target, priority, access mode and item filters.
+ae2ds_item_storage_bus_flavor,A cable without a cable.
+ae2ds_item_import_bus_name,ME Import Bus
+ae2ds_item_import_bus_desc,Pulls up to 9 marked items from a target container into the ME network every second in traverse or cycle mode.
+ae2ds_item_import_bus_flavor,It takes. Politely.
+ae2ds_item_export_bus_name,ME Export Bus
+ae2ds_item_export_bus_desc,Pushes up to 9 marked items from the ME network into a target container every second in traverse or cycle mode.
+ae2ds_item_export_bus_flavor,It gives. Sometimes.
+ae2ds_item_pattern_provider_name,ME Pattern Provider
+ae2ds_item_pattern_provider_desc,Feeds encoded processing patterns into a real machine and automatically collects outputs into the ME network.
+ae2ds_item_pattern_provider_flavor,Nine slots and very strong opinions.
+ae2ds_item_blank_pattern_name,Blank Pattern
+ae2ds_item_blank_pattern_desc,An unencoded pattern. Activate it or use the terminal's Patterns tab to encode it.
+ae2ds_item_blank_pattern_flavor,Still a blank slate.
+ae2ds_item_terminal_name,ME Terminal
+ae2ds_item_terminal_desc,Unified access point for the ME network: item and fluid storage, pattern encoding, and auto-crafting jobs.
+ae2ds_item_terminal_flavor,Warm to the touch and awaiting instructions.
+ae2ds_item_crafting_unit_name,ME Crafting Unit
+ae2ds_item_crafting_unit_desc,A 2x2 CPU block. Install one universal storage component (1k-256k) to add its capacity to the connected crafting CPU.
+ae2ds_item_crafting_unit_flavor,One quarter of a very small factory.
+ae2ds_item_accelerator_name,Crafting Co-Processing Unit
+ae2ds_item_accelerator_desc,Adds +1 parallel crafting operation to the adjacent crafting CPU (maximum 16).
+ae2ds_item_accelerator_flavor,Go faster. Somehow.
+ae2ds_debug_spawn_kit,Spawn AE2 Test Kit
+ae2ds_ui_not_implemented_title,AE2 Deep Space
+ae2ds_ui_not_implemented_header,Not implemented yet
+ae2ds_ui_not_implemented_body,{0} exists. Its gameplay arrives in a later phase.
+ae2ds_ui_not_implemented_id,Identifier - {0}
+ae2ds_ui_not_implemented_tags,AE2 tags -
+ae2ds_ui_not_implemented_no_tags,(none)
+ae2ds_ui_not_implemented_close,Close
+ae2ds_debug_snapshot_test,Test Snapshot Roundtrip
+ae2ds_reject_unknown,Cannot store this item.
+ae2ds_reject_container,Digital storage does not accept containers.
+ae2ds_reject_machine,Digital storage does not accept machines.
+ae2ds_reject_content,Digital storage does not accept items with contents.
+ae2ds_reject_ae2_part,Digital storage does not accept AE2 parts.
+ae2ds_reject_pattern,Digital storage does not accept patterns.
+ae2ds_debug_cell_storage_test,Test Cell Storage
+ae2ds_debug_give_filled_cell,Give Filled 1k Cell
+ae2ds_cell_window_header,Cell Contents
+ae2ds_cell_window_kind,{0} cell · {1}
+ae2ds_cell_window_used,Used: {0} / {1} units
+ae2ds_cell_window_used_fluid,Used: {0} / {1} mL
+ae2ds_cell_window_types,Types: {0} / {1}
+ae2ds_cell_window_variants,Contents:
+ae2ds_cell_window_empty,This cell is empty.
+ae2ds_cell_window_more,… and {0} more
+ae2ds_cell_window_close,Close
+ae2ds_cell_kind_item,Item
+ae2ds_cell_kind_fluid,Fluid
+ae2ds_cell_variant_line,{0} × {1}
+ae2ds_cell_fluid_line,{0}: {1} mL
+ae2ds_cell_item_unknown,Unknown item ({0})
+ae2ds_cell_liquid_unknown,Unknown liquid ({0})
+ae2ds_cell_tooltip_kind,{0} storage cell · {1}
+ae2ds_cell_tooltip_capacity,Capacity: {0} / {1} units
+ae2ds_cell_tooltip_fluid_capacity,Capacity: {0} / {1} mL
+ae2ds_cell_tooltip_types,Types: {0} / {1}
+ae2ds_cell_tooltip_fluids,Fluids: {0} / {1}
+ae2ds_cell_unsupported_version,This cell was written by a newer mod version and is read-only.
+ae2ds_debug_dump_network,Dump Network
+ae2ds_debug_force_rebuild,Force Rebuild
+ae2ds_debug_network_test,Test Network Storage
+ae2ds_drive_window_cells_label,Storage Cells
+ae2ds_drive_tooltip_cells,Storage cells: {0} / {1}
+ae2ds_drive_tooltip_capacity,Item storage: {0} / {1} units
+ae2ds_drive_tooltip_types,Item types: {0}
+ae2ds_drive_tooltip_fluid,Fluid storage: {0} / {1} mL
+ae2ds_drive_tooltip_priority,Priority: {0}
+ae2ds_drive_tooltip_status,Status: {0}
+ae2ds_drive_status_valid,OK
+ae2ds_drive_status_invalid,Invalid
+ae2ds_item_cell_item_housing_name,Item Cell Housing
+ae2ds_item_cell_item_housing_desc,An empty ME item storage cell housing. A universal storage component snaps into it.
+ae2ds_item_cell_item_housing_flavor,An empty shell waiting for memory.
+ae2ds_item_cell_fluid_housing_name,Fluid Cell Housing
+ae2ds_item_cell_fluid_housing_desc,An empty ME fluid storage cell housing. A universal storage component snaps into it.
+ae2ds_item_cell_fluid_housing_flavor,An empty shell waiting for a tank.
+ae2ds_item_component_1k_name,Storage Component (1k)
+ae2ds_item_component_1k_desc,A 1k storage component. It fits item and fluid cell housings alike.
+ae2ds_item_component_1k_flavor,The part that actually remembers things.
+ae2ds_item_component_4k_name,Storage Component (4k)
+ae2ds_item_component_4k_desc,A 4k storage component. It fits item and fluid cell housings alike.
+ae2ds_item_component_4k_flavor,The part that actually remembers things.
+ae2ds_item_component_16k_name,Storage Component (16k)
+ae2ds_item_component_16k_desc,A 16k storage component. It fits item and fluid cell housings alike.
+ae2ds_item_component_16k_flavor,The part that actually remembers things.
+ae2ds_item_component_64k_name,Storage Component (64k)
+ae2ds_item_component_64k_desc,A 64k storage component. It fits item and fluid cell housings alike.
+ae2ds_item_component_64k_flavor,The part that actually remembers things.
+ae2ds_item_component_256k_name,Storage Component (256k)
+ae2ds_item_component_256k_desc,A 256k storage component. It fits item and fluid cell housings alike.
+ae2ds_item_component_256k_flavor,The part that actually remembers things.
+ae2ds_debug_cell_disassembly_test,Test Cell Disassembly
+ae2ds_cell_component_name,Stuck storage component: {0} ({1})
+ae2ds_cell_component_stuck,Storage component (stuck - use a screwdriver to remove)
+ae2ds_cell_tooltip_disassemble,Use a screwdriver to disassemble
+ae2ds_disassembly_success,Disassembled {0} into {1} + {2}.
+ae2ds_disassembly_failed,Could not disassemble {0}: {1}.
+ae2ds_disassembly_reason_not_cell,it is not a storage cell
+ae2ds_disassembly_reason_not_empty,it still contains items or fluid
+ae2ds_disassembly_reason_no_space,there is no room for the parts
+ae2ds_disassembly_reason_create_failed,the parts could not be created
+ae2ds_terminal_title,ME Terminal
+ae2ds_tab_storage,Storage
+ae2ds_tab_crafting,Crafting
+ae2ds_tab_patterns,Patterns
+ae2ds_tab_jobs,Jobs
+ae2ds_coming_later,This page arrives in a later phase.
+ae2ds_storage_search,Search items...
+ae2ds_filter_all,All
+ae2ds_filter_items,Items
+ae2ds_filter_fluids,Fluids
+ae2ds_view_source,View source
+ae2ds_view_type,View type
+ae2ds_source_stored,Stored
+ae2ds_source_craftable,Craftable
+ae2ds_sort_by,Sort by
+ae2ds_sort_name,Name
+ae2ds_sort_mod,Mod
+ae2ds_sort_count,Count
+ae2ds_order_by,Order
+ae2ds_order_asc,Ascending
+ae2ds_order_desc,Descending
+ae2ds_terminal_length,Terminal length
+ae2ds_length_shortest,Shortest
+ae2ds_length_short,Short
+ae2ds_length_medium,Medium
+ae2ds_length_long,Long
+ae2ds_length_longest,Longest
+ae2ds_drop_hint,Drag items here to store them; Shift+drag a liquid container to store its fluid
+ae2ds_storage_tooltip,{0} x {1}
+ae2ds_storage_tooltip_craftable,{0} (craftable, not stored)
+ae2ds_drop_no_space,Drop refused: the network has no free item storage.
+ae2ds_drop_held,Could not store or return {0}; it is held in the terminal drop area.
+ae2ds_drop_partial,Only {0} of {1} was stored; the remainder is held in the terminal drop area.
+ae2ds_extract_none,No matching items to extract.
+ae2ds_extract_success,Extracted {0} x {1}.
+ae2ds_extract_partial,Backpack full; returned {0} unit(s) of {1} to the network.
+ae2ds_extract_failed,Could not extract {0}.
+ae2ds_extract_no_target,Released over nothing; {0} x {1} stays in the network.
+ae2ds_extract_drag_partial,Placed {0}; returned {1} x {2} to the network.
+ae2ds_setting_filter,Filter
+ae2ds_setting_sort,Sort
+ae2ds_setting_order,Order
+ae2ds_setting_length,Terminal length
+ae2ds_setting_filter_tooltip,0 = all, 1 = items, 2 = fluids
+ae2ds_setting_sort_tooltip,0 = name, 1 = mod, 2 = count
+ae2ds_setting_order_tooltip,0 = ascending, 1 = descending
+ae2ds_setting_length_tooltip,0 = shortest, 1 = short, 2 = medium, 3 = long, 4 = longest
+ae2ds_fluid_hold_container,Hold a liquid container to take fluid.
+ae2ds_fluid_container_full,The liquid container is full.
+ae2ds_fluid_network_empty,No {0} in the network.
+ae2ds_fluid_not_container,{0} is not a liquid container.
+ae2ds_fluid_stored,Stored {0} of {1}.
+ae2ds_fluid_extracted,Extracted {0} of {1}.
+ae2ds_fluid_transfer_failed,Could not transfer {0}.
+ae2ds_fluid_tooltip,{0}\n{1}
+ae2ds_fluid_no_liquid,The container has no liquid.
+ae2ds_fluid_no_capacity,The network has no fluid capacity.
+ae2ds_fluid_no_variant,No fluid variant on that cell.
+ae2ds_fluid_partial,Stored {0}; {1} remains in the container.
+ae2ds_fluid_no_backpack_container,No liquid container with free space in your backpack.
+ae2ds_fluid_no_backpack_content,No liquid container with liquid in your backpack.
+ae2ds_fluid_pending,Fluid selected: {0}. Click a container to fill it; click an input/output list in the pattern editor to add a fluid line; click elsewhere to cancel.
+ae2ds_fluid_pending_cancelled,Fluid fill cancelled.
+ae2ds_fluid_pending_pattern,Fluid selected: {0} was added to the pattern editor.
+ae2ds_debug_probe_fluid_gesture,Probe Fluid Gesture
+ae2ds_debug_fluid_terminal_test,Test Fluid Terminal
+ae2ds_debug_dump_variants,Dump Variants
+ae2ds_debug_drop_probe,Debug Drop Probe
+ae2ds_debug_terminal_shape,Log Terminal Shape
+ae2ds_bus_window_title,ME Storage Bus
+ae2ds_bus_target_label,Target
+ae2ds_bus_target_unknown,Unknown target:
+ae2ds_bus_priority_label,Priority
+ae2ds_bus_priority_invalid,Priority must be a whole number.
+ae2ds_bus_mode_label,Access mode
+ae2ds_bus_mode_read_write,Read/write
+ae2ds_bus_mode_read_only,Read only (extract only)
+ae2ds_bus_mode_write_only,Write only (insert only)
+ae2ds_bus_filter_mode_label,Filter mode
+ae2ds_bus_filter_all,All items
+ae2ds_bus_filter_allow,Allow only listed
+ae2ds_bus_filter_block,Block listed
+ae2ds_bus_filters_label,Filtered identifiers
+ae2ds_bus_filter_empty,No filters. Use Add from world or leave empty.
+ae2ds_bus_filter_remove,Remove
+ae2ds_bus_pick,Add from world
+ae2ds_bus_pick_hint,Left-click an item to add it. Right-click or Esc to stop.
+ae2ds_bus_pick_added,Filter added.
+ae2ds_bus_pick_none,No item was added.
+ae2ds_bus_pick_cancelled,World picking stopped.
+ae2ds_bus_status_label,Status
+ae2ds_bus_status_connected,Connected
+ae2ds_bus_status_disconnected,Not connected
+ae2ds_bus_status_items,Items: {0}
+ae2ds_bus_save,Save
+ae2ds_bus_cancel,Cancel
+ae2ds_bus_saved,Configuration saved.
+ae2ds_bus_missing_bus,The storage bus is no longer in the shop.
+ae2ds_bus_target_parent,Parent container
+ae2ds_bus_target_front_counter,Front counter
+ae2ds_bus_target_back_counter,Back counter
+ae2ds_bus_target_back_counter_extra,Back counter (extra)
+ae2ds_bus_target_display_case,Display case
+ae2ds_bus_target_player_inventory,Player inventory
+ae2ds_bus_target_hidden,Hidden storage
+ae2ds_bus_target_afterhour,After-hours storage
+ae2ds_bus_target_hireling,Hireling inventory
+ae2ds_bus_target_vending_machine,Vending machine
+ae2ds_bus_target_vending_fountain,Vending fountain
+ae2ds_bus_target_sold,Sold items
+ae2ds_bus_target_trash,Trash can
+ae2ds_bus_error_no_parent,The bus is not inside a container.
+ae2ds_bus_error_no_target,Target not found.
+ae2ds_bus_error_ae2_part,An AE2 part cannot be a target.
+ae2ds_bus_error_no_inventory,The target has no inventory.
+ae2ds_bus_error_self,A bus cannot target itself.
+ae2ds_debug_storage_bus_test,Test Storage Bus
+ae2ds_item_controller_name,ME Controller
+ae2ds_item_controller_desc,A network controller that powers the ME network. Insert a charged battery to keep the shop ME network and automation online.
+ae2ds_item_controller_flavor,Twelve lights and a very important job.
+ae2ds_controller_window_status_label,Status
+ae2ds_controller_window_battery_label,Battery
+ae2ds_controller_status_format,Status: {0}
+ae2ds_controller_status_powered,Powered
+ae2ds_controller_status_unpowered,Unpowered
+ae2ds_controller_tooltip_status,Power: {0}
+ae2ds_controller_tooltip_charge,Charge: {0} / {1}
+ae2ds_controller_tooltip_no_battery,No battery inserted
+ae2ds_debug_machine_presentation_test,Test Machine Presentation
+ae2ds_bus_window_title_import,ME Import Bus
+ae2ds_bus_window_title_export,ME Export Bus
+ae2ds_bus_budget_label,Budget per night
+ae2ds_bus_budget_invalid,Enter a whole number from 1 to 4096.
+ae2ds_bus_tooltip_hint,Activate to run the bus. Use the Configure menu action to edit its settings.
+ae2ds_bus_tooltip_import,Automatic insertions into the bound container are moved into the ME network. Items placed by hand and pinned items stay.
+ae2ds_debug_import_export_test,Test Import/Export
+ae2ds_debug_run_night_tick,Run Night Tick Now
+ae2ds_debug_dump_bus_state,Dump Bus State
+ae2ds_pattern_kind_crafting,Crafting pattern
+ae2ds_pattern_kind_processing,Processing pattern
+ae2ds_pattern_tooltip_kind,Type: {0}
+ae2ds_pattern_tooltip_primary,Primary output: {0}
+ae2ds_pattern_tooltip_counts,Inputs: {0} · Outputs: {1}
+ae2ds_pattern_tooltip_inputs,Inputs: {0}
+ae2ds_pattern_tooltip_outputs,Outputs: {0}
+ae2ds_pattern_primary_mark,(primary)
+ae2ds_pattern_corrupt,Pattern data is corrupt
+ae2ds_pattern_blank_hint,Blank pattern - activate to encode it.
+ae2ds_pattern_unknown_item,Unknown item ({0})
+ae2ds_pattern_unknown_liquid,Unknown liquid ({0})
+ae2ds_pattern_summary,{0} · {1} · {2} input(s)
+ae2ds_pattern_new,New pattern
+ae2ds_pattern_no_blank,No blank pattern in your backpack.
+ae2ds_pattern_backpack_full,Your backpack is full; a blank pattern could not be split off.
+ae2ds_pattern_create_failed,Could not create a pattern item.
+ae2ds_pattern_not_blank,This pattern is already encoded.
+ae2ds_pattern_missing_item,The pattern item is no longer available.
+ae2ds_pattern_saved,Pattern saved.
+ae2ds_pattern_cancelled,Encoding cancelled; the pattern is still blank.
+ae2ds_pattern_editor_title,Pattern Encoder
+ae2ds_pattern_preview_title,Encoded Pattern Preview (opened via Configure)
+ae2ds_pattern_kind_label,Type:
+ae2ds_pattern_inputs_label,Inputs
+ae2ds_pattern_outputs_label,Outputs
+ae2ds_pattern_pick,Pick from world
+ae2ds_pattern_pick_hint,Left-click an item to add it; right-click or Escape to stop.
+ae2ds_pattern_pick_none,Nothing was picked.
+ae2ds_pattern_pick_cancelled,Stop picking
+ae2ds_pattern_pick_added,Added to the pattern.
+ae2ds_pattern_pick_rejected,That item cannot be used in a pattern.
+ae2ds_pattern_pick_empty_fluid,That container has no liquid.
+ae2ds_pattern_remove,Remove this line
+ae2ds_pattern_primary,Primary output
+ae2ds_pattern_empty_inputs,No inputs yet.
+ae2ds_pattern_empty_outputs,No outputs yet.
+ae2ds_pattern_save,Save
+ae2ds_pattern_cancel,Cancel
+ae2ds_pattern_close,Close
+ae2ds_pattern_view,View
+ae2ds_pattern_list_empty,No encoded patterns found.
+ae2ds_pattern_reject_no_inputs,Add at least one input.
+ae2ds_pattern_reject_no_outputs,Add at least one output.
+ae2ds_pattern_reject_empty_id,A line is missing its item or liquid.
+ae2ds_pattern_reject_bad_count,Every quantity must be greater than zero.
+ae2ds_pattern_reject_too_many_inputs,At most 81 inputs are allowed.
+ae2ds_pattern_reject_too_many_outputs,At most 27 outputs are allowed.
+ae2ds_pattern_reject_unknown_kind,Unknown pattern type.
+ae2ds_pattern_reject_unknown_item,Unknown item.
+ae2ds_pattern_reject_unknown_liquid,Unknown liquid.
+ae2ds_pattern_reject_ae2_part,AE2 parts cannot be pattern inputs or outputs.
+ae2ds_pattern_reject_pattern,Patterns cannot be pattern inputs or outputs.
+ae2ds_pattern_reject_container,Containers cannot be pattern inputs or outputs.
+ae2ds_pattern_reject_machine,Machines cannot be pattern inputs or outputs.
+ae2ds_pattern_reject_content,Items holding contents cannot be pattern inputs or outputs.
+ae2ds_debug_pattern_test,Test Patterns
+ae2ds_debug_dump_pattern_page,Dump Pattern Page
+ae2ds_pattern_encoded_name,Encoded Pattern
+ae2ds_pattern_encoded_desc,A pattern that carries input/output data. Configure opens the preview; it can be reset to blank in place.
+ae2ds_pattern_reset,Reset to Blank
+ae2ds_pattern_reset_done,Pattern reset to blank; the item itself was kept.
+ae2ds_pattern_reset_confirm,Reset this pattern to blank? The item is kept.
+ae2ds_pattern_reset_failed,Reset failed; the pattern data is unchanged.
+ae2ds_pattern_menu_reset,Reset to Blank
+ae2ds_pattern_page_hint,Top: storage. Click a cell to add it, Shift+click for outputs, or drag a cell onto a list. Bottom: the editor and encode.
+ae2ds_pattern_open_hint,Click to open the pattern editor
+ae2ds_pattern_top_slot,Pattern slot
+ae2ds_pattern_slot_empty,Pattern slot: empty (drop a blank or encoded pattern here)
+ae2ds_pattern_slot_blank,Slot: {0} (blank, ready to encode)
+ae2ds_pattern_slot_encoded,Slot: {0} (encoded)
+ae2ds_pattern_slot_corrupt,Slot: {0} (corrupt)
+ae2ds_pattern_slot_hint,Drop a pattern here; drag it out anytime. Blank and encoded patterns both work. When empty, Encode takes a blank from the AE network, then from your backpack.
+ae2ds_pattern_slot_occupied,That slot already holds a pattern.
+ae2ds_pattern_encode,Encode →
+ae2ds_pattern_encode_done,Pattern encoded. Take it from the output slot.
+ae2ds_pattern_encode_failed,Encoding failed.
+ae2ds_pattern_load_done,Loaded the pattern into the editor.
+ae2ds_pattern_output_slot,Output
+ae2ds_pattern_output_empty,Output: empty
+ae2ds_pattern_output_taken,Moved to your backpack.
+ae2ds_pattern_output_in_bag,The encoded pattern is already in your backpack.
+ae2ds_pattern_drop_hint,Drop an item onto a row slot to replace it, or into the input/output list to add a line. Patterns go into the pattern slots.
+ae2ds_pattern_focus_inputs,Now editing inputs. Click a storage cell to add it here.
+ae2ds_pattern_focus_outputs,Now editing outputs. Click a storage cell to add it here.
+ae2ds_pattern_click_add,Drop an item here to replace this line; drop on empty list space to add a line.
+ae2ds_pattern_clear,Clear draft
+ae2ds_pattern_clear_done,Draft cleared; the pattern slot was kept.
+ae2ds_pattern_qty_invalid,Quantity must be a positive whole number.
+ae2ds_pattern_list_label,Encoded patterns
+ae2ds_pattern_list_hint,In-place reset keeps the item and clears its pattern data.
+ae2ds_pattern_no_blank_anywhere,No blank pattern was found in the AE network or your backpack.
+ae2ds_pattern_overwrite_confirm,The editor has lines. Click the pattern slot again to load this pattern and replace the draft.
+ae2ds_provider_error_no_machine,No machine is installed in the machine slot.
+ae2ds_provider_error_no_pattern,This slot is waiting but its pattern is missing.
+ae2ds_provider_error_corrupt,This pattern is corrupt or is not a valid processing pattern.
+ae2ds_provider_error_fluid,This pattern needs fluids; the provider cannot move them yet.
+ae2ds_provider_error_missing_input,The network does not hold every input this pattern needs.
+ae2ds_provider_error_machine_rejected,The machine refused part of the input; every unit was returned.
+ae2ds_provider_error_timeout,No output appeared before the provider timed out.
+ae2ds_provider_error_restore,An item could not be restored from the network; nothing was lost.
+ae2ds_provider_error_unknown,Unknown provider error.
+ae2ds_provider_status_format,Status: {0}
+ae2ds_provider_status_idle,Idle
+ae2ds_provider_status_waiting,Waiting for output ({0})
+ae2ds_provider_status_error,Errors ({0})
+ae2ds_provider_status_no_machine,No machine installed
+ae2ds_provider_window_machine_label,Machine
+ae2ds_provider_window_patterns_label,Patterns
+ae2ds_provider_window_blocking_toggle,Blocking: {0}
+ae2ds_provider_window_clear_errors,Clear errors
+ae2ds_provider_blocking_on,on
+ae2ds_provider_blocking_off,off
+ae2ds_provider_tooltip_status,Status: {0}
+ae2ds_provider_tooltip_slots,Slots: {0} waiting / {1} error / {2} total
+ae2ds_provider_tooltip_machine,Machine: {0}
+ae2ds_provider_tooltip_no_machine,none
+ae2ds_provider_tooltip_blocking,Blocking: {0}
+ae2ds_provider_tooltip_hint,Open the provider window to install a machine and nine processing patterns. Patterns run during the night.
+ae2ds_debug_test_pattern_provider,Test Pattern Provider
+ae2ds_debug_dump_providers,Dump Providers
+ae2ds_crafting_unit_window_header,Crafting Unit
+ae2ds_crafting_unit_slot_label,Storage component
+ae2ds_crafting_unit_status_empty,No storage component installed.
+ae2ds_crafting_unit_status_format,Component: {0} - capacity {1} units
+ae2ds_crafting_unit_tooltip_component,Component: {0}
+ae2ds_crafting_unit_tooltip_capacity,Adds {0} units to the CPU
+ae2ds_crafting_unit_tooltip_empty,Empty: install a storage component (1k-256k).
+ae2ds_crafting_unit_tooltip_disassemble,Use a screwdriver to separate the unit and its component.
+ae2ds_accelerator_tooltip,Adds +1 parallel operation to the adjacent crafting CPU (maximum 16).
+ae2ds_disassembly_reason_crafting_no_component,it has no storage component installed
+ae2ds_disassembly_reason_cpu_job_running,a crafting job is running on this CPU
+ae2ds_debug_crafting_cpu_test,Test Crafting CPU
+ae2ds_job_state_queued,Queued
+ae2ds_job_state_running,Running
+ae2ds_job_state_done,Done
+ae2ds_job_state_failed,Failed
+ae2ds_job_state_cancelled,Cancelled
+ae2ds_job_state_label,State: {0}
+ae2ds_job_error_label,Error: {0}
+ae2ds_job_progress,Progress: {0}/{1}
+ae2ds_job_remaining,Remaining: {0} of {1}
+ae2ds_job_cpu_format,CPU #{0}
+ae2ds_job_cpu_status,CPU #{0}: {1}/{2} units
+ae2ds_job_item_line,{0} x{1}
+ae2ds_job_title,Crafting jobs
+ae2ds_job_list_empty,No crafting jobs on any CPU.
+ae2ds_job_cancel,Cancel
+ae2ds_job_clear_finished,Clear finished
+ae2ds_job_refresh,Refresh
+ae2ds_job_cleared,Cleared {0} job(s).
+ae2ds_job_cancelled_ok,Job cancelled; held items were returned where possible.
+ae2ds_job_blocked_hint,Output is waiting for network space; retried every second.
+ae2ds_job_selected,Selected: {0}
+ae2ds_job_select_item,Select an output to craft.
+ae2ds_job_quantity_label,Quantity
+ae2ds_job_submit,Craft
+ae2ds_job_accepted,Queued {1} x {0} on CPU #{2} ({3}/{4} units).
+ae2ds_job_no_craftable,No craftable outputs. Encode a crafting pattern and place it in a provider.
+ae2ds_job_no_cpu_hint,No crafting CPU has enough free capacity.
+ae2ds_job_processing_queued,Processing job queued; the provider will run it on its machine.
+ae2ds_job_error_no_save,Load a save before crafting.
+ae2ds_job_error_qty,Enter a quantity between 1 and 1000000.
+ae2ds_job_error_no_pattern,No crafting pattern produces that item.
+ae2ds_job_error_no_cpu,No crafting CPU is available.
+ae2ds_job_error_cpu_failed,A CPU has a failed job; clear it on the Jobs page first.
+ae2ds_job_error_cpu_busy,Every CPU is busy with another job.
+ae2ds_job_error_capacity,No CPU has enough free capacity for this job.
+ae2ds_job_error_capacity_run,The CPU lost capacity while this job was loaded.
+ae2ds_job_error_write,The job could not be saved onto the CPU.
+ae2ds_job_error_missing,Missing: {0}
+ae2ds_job_error_output_blocked,Output blocked: the network is full.
+ae2ds_job_error_pattern,The pattern is invalid.
+ae2ds_job_error_fluid,Fluid patterns are not supported by the job engine yet.
+ae2ds_job_error_restore,An output item could not be created; nothing was consumed.
+ae2ds_job_error_unknown,Job error: {0}
+ae2ds_job_error_no_provider,No pattern provider has this processing pattern. Put the pattern in a provider with a machine.
+ae2ds_job_error_provider_busy,That provider slot is already working on another job.
+ae2ds_job_error_provider_gone,The provider or its pattern disappeared; the job was stopped.
+ae2ds_job_error_provider_no_machine,The provider has no machine attached.
+ae2ds_job_error_provider_input,The provider could not insert the recipe inputs into the machine.
+ae2ds_job_error_provider_timeout,The machine did not produce the expected output in time.
+ae2ds_job_error_provider_failed,The provider failed to run this pattern.
+ae2ds_debug_crafting_job_test,Test Crafting Jobs
+ae2ds_job_plan_title,Craft job
+ae2ds_job_plan_step1,Quantity for {0}
+ae2ds_job_plan_step2,Review the single-step plan and choose a CPU.
+ae2ds_job_plan_input,{0}: need {1}, have {2}
+ae2ds_job_plan_output,{0} x {1}
+ae2ds_job_plan_missing,missing
+ae2ds_job_plan_cpus,Crafting CPUs
+ae2ds_job_plan_cpu_option,CPU #{0}: {1}/{2} units, parallel {3}
+ae2ds_job_plan_no_cpu,No CPU can take this job. Free capacity, clear a failed job, or build a processing CPU.
+ae2ds_job_plan_confirm,Confirm craft
+ae2ds_job_plan_cancel,Cancel
+ae2ds_job_plan_close,Close
+ae2ds_job_plan_result,Job {0} submitted ({1}).
+ae2ds_job_plan_stale,That CPU is no longer available; choose another.
+
+ae2ds_job_error_cycle,Pattern cycle detected: {0}
+ae2ds_job_error_too_deep,Pattern dependency chain is too deep (max 16 levels).
+ae2ds_job_error_too_large,Crafting plan exceeds the maximum item limit; reduce quantity.
+ae2ds_job_plan_step2_tree,Review the recursive crafting plan and choose a CPU.
+ae2ds_job_plan_tree_header,Recursive plan ({0} steps):
+ae2ds_job_plan_tree_node,{0}: need {1} (stock {2}, craft {3})
+ae2ds_job_plan_tree_missing,{0}: need {1} (stock {2}, missing {3})
+ae2ds_job_plan_byproducts,Byproducts: {0}
+ae2ds_job_plan_peak,Estimated CPU peak: {0} units
+ae2ds_job_step_line,[{0}] {1}: {2}/{3} remaining
+ae2ds_job_step_waiting,[{0}] {1}: waiting {2} ({3}/{4} remaining)
+ae2ds_job_step_done,[{0}] {1}: done ({2} crafts)
+ae2ds_job_kind_crafting,Crafting
+ae2ds_job_kind_processing,Processing
+ae2ds_debug_recursive_crafting_test,Test Recursive Crafting
+ae2ds_power_offline_banner,⚠ Insufficient Power / ME Network Offline (insert a charged battery in an ME Controller)
+ae2ds_power_online_status,ME Network Online (Power: {0}/{1})
+ae2ds_power_offline_error,ME Network offline: power an ME Controller or disable power in Mod Config.
+ae2ds_cfg_power_enabled,Enable ME Network Power
+ae2ds_cfg_power_enabled_tip,When enabled, at least one powered ME Controller is required for automation and crafting.
+ae2ds_cfg_usage_mult,Network Power Multiplier
+ae2ds_cfg_usage_mult_tip,Scales nightly ME network energy drain (0 = free, 1.0 = default).
+ae2ds_cfg_import_budget,Import Bus Nightly Budget
+ae2ds_cfg_import_budget_tip,Maximum item units one import bus moves per night.
+ae2ds_cfg_export_budget,Export Bus Nightly Budget
+ae2ds_cfg_export_budget_tip,Maximum item units one export bus pushes per night.
+ae2ds_cfg_provider_timeout,Pattern Provider Timeout (Days)
+ae2ds_cfg_provider_timeout_tip,Days before a waiting machine recipe is marked timed out.
+ae2ds_cfg_max_job_items,Max Crafting Job Items
+ae2ds_cfg_max_job_items_tip,Safety cap for total planned units in a single recursive crafting job.
+ae2ds_cfg_debug_logs,Enable Verbose Debug Logs
+ae2ds_cfg_debug_logs_tip,Write per-step crafting and Dr. Jackson stock diagnostics to F8.
+ae2ds_debug_phase10_test,Test Power, Config & Stress
+
+# Fluid buses, 9-mark continuous tick & Houraisan Kaguya acquisition
+ae2ds_item_fluid_import_bus_name,ME Fluid Import Bus
+ae2ds_item_fluid_import_bus_desc,Attaches to any fluid container or inventory and pulls up to 9 marked fluids into the ME network every second.
+ae2ds_item_fluid_import_bus_flavor,Drains every last drop straight into digital storage.
+ae2ds_item_fluid_export_bus_name,ME Fluid Export Bus
+ae2ds_item_fluid_export_bus_desc,Pushes up to 9 marked fluids from the ME network into target fluid containers every second.
+ae2ds_item_fluid_export_bus_flavor,Metered down to the millilitre.
+ae2ds_bus_window_title_fluid_import,ME Fluid Import Bus Config
+ae2ds_bus_window_title_fluid_export,ME Fluid Export Bus Config
+ae2ds_bus_tooltip_fluid_import,Drag onto any fluid container to bind & drain immediately; open or Configure to mark up to 9 fluids.
+ae2ds_bus_tooltip_fluid_export,Drag onto any fluid container to bind & fill immediately; open or Configure to mark up to 9 fluids.
+ae2ds_bus_transfer_mode_label,Transfer Mode
+ae2ds_bus_transfer_traverse,Traverse (finish current entry before next)
+ae2ds_bus_transfer_cycle,Cycle (rotate across marked entries)
+ae2ds_bus_marked_label,Marked Items ({0}/{1}) — per-second qty
+ae2ds_bus_marked_fluid_label,Marked Fluids ({0}/{1}) — per-second mL
+ae2ds_bus_marked_empty,No marked entries yet (Import pulls all when empty; Export requires marks).
+ae2ds_bus_marked_full,Up to 9 items or fluids may be marked.
+ae2ds_bus_marked_qty_unit,/s
+ae2ds_bus_marked_qty_ml,mL/s
+ae2ds_bus_add_fluid,Add Fluid
+ae2ds_bus_pick_fluid,Pick Fluid from Container
+ae2ds_bus_pick_fluid_hint,Click a filled fluid container in the world to add its fluid (Right-click/Esc cancels)
+ae2ds_bus_run_now,Run Now
+ae2ds_bus_run_done,Transferred {0} unit(s)
+ae2ds_bus_run_fluid_done,Transferred {0} mL
+ae2ds_bus_status_fluids,{0} fluid container(s)
+ae2ds_bus_tick_hint,Runs automatically every 1s while the ME network is online.
+ae2ds_upgrade_alien_tech_title,Alien Technology
+ae2ds_upgrade_alien_tech_desc,Unlock a deep-space frequency to contact alien merchant Houraisan Kaguya. She arrives tomorrow and unlocks a 1000-credit nightly service to summon her with AE2 machines, buses, and components.
+ae2ds_service_kaguya_name,Summon "Houraisan Kaguya"
+ae2ds_kaguya_name,Houraisan Kaguya
+ae2ds_kaguya_dialog_1,My, someone actually tuned into this deep-space frequency? I am Houraisan Kaguya — visiting from far beyond your station's moon.
+ae2ds_kaguya_dialog_2,I brought a few spatial storage machines, buses, and components along. Take whatever catches your eye — your local credits will do nicely.
+
+# Fluid buses, 9-mark continuous tick & Houraisan Kaguya acquisition
+ae2ds_item_fluid_import_bus_name,ME Fluid Import Bus
+ae2ds_item_fluid_import_bus_desc,Attaches to any fluid container or inventory and pulls up to 9 marked fluids into the ME network every second.
+ae2ds_item_fluid_import_bus_flavor,Drains every last drop straight into digital storage.
+ae2ds_item_fluid_export_bus_name,ME Fluid Export Bus
+ae2ds_item_fluid_export_bus_desc,Pushes up to 9 marked fluids from the ME network into target fluid containers every second.
+ae2ds_item_fluid_export_bus_flavor,Metered down to the millilitre.
+ae2ds_bus_window_title_fluid_import,ME Fluid Import Bus Config
+ae2ds_bus_window_title_fluid_export,ME Fluid Export Bus Config
+ae2ds_bus_tooltip_fluid_import,Drag onto any fluid container to bind & drain immediately; open or Configure to mark up to 9 fluids.
+ae2ds_bus_tooltip_fluid_export,Drag onto any fluid container to bind & fill immediately; open or Configure to mark up to 9 fluids.
+ae2ds_bus_transfer_mode_label,Transfer Mode
+ae2ds_bus_transfer_traverse,Traverse (finish current entry before next)
+ae2ds_bus_transfer_cycle,Cycle (rotate across marked entries)
+ae2ds_bus_marked_label,Marked Items ({0}/{1}) — per-second qty
+ae2ds_bus_marked_fluid_label,Marked Fluids ({0}/{1}) — per-second mL
+ae2ds_bus_marked_empty,No marked entries yet (Import pulls all when empty; Export requires marks).
+ae2ds_bus_marked_full,Up to 9 items or fluids may be marked.
+ae2ds_bus_marked_qty_unit,/s
+ae2ds_bus_marked_qty_ml,mL/s
+ae2ds_bus_add_fluid,Add Fluid
+ae2ds_bus_pick_fluid,Pick Fluid from Container
+ae2ds_bus_pick_fluid_hint,Click a filled fluid container in the world to add its fluid (Right-click/Esc cancels)
+ae2ds_bus_run_now,Run Now
+ae2ds_bus_run_done,Transferred {0} unit(s)
+ae2ds_bus_run_fluid_done,Transferred {0} mL
+ae2ds_bus_status_fluids,{0} fluid container(s)
+ae2ds_bus_tick_hint,Runs automatically every 1s while the ME network is online.
+ae2ds_upgrade_alien_tech_title,Alien Technology
+ae2ds_upgrade_alien_tech_desc,Unlock a deep-space frequency to contact alien merchant Houraisan Kaguya. She arrives tomorrow and unlocks a 1000-credit nightly service to summon her with AE2 machines, buses, and components.
+ae2ds_service_kaguya_name,Summon "Houraisan Kaguya"
+ae2ds_kaguya_name,Houraisan Kaguya
+ae2ds_kaguya_dialog_1,My, someone actually tuned into this deep-space frequency? I am Houraisan Kaguya — visiting from far beyond your station's moon.
+ae2ds_kaguya_dialog_2,I brought a few spatial storage machines, buses, and components along. Take whatever catches your eye — your local credits will do nicely.
